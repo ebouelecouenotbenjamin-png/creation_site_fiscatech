@@ -1,0 +1,9 @@
+export { HeroSection } from "./HeroSection";
+export { ServiceChoiceSection } from "./ServiceChoiceSection";
+export { FiscalServicesSection } from "./FiscalServicesSection";
+export { ITServicesSection } from "./ITServicesSection";
+export { WhyChooseSection } from "./WhyChooseSection";
+export { ProcessSection } from "./ProcessSection";
+export { TestimonialsSection } from "./TestimonialsSection";
+export { FAQSection } from "./FAQSection";
+export { ContactSection } from "./ContactSection";
